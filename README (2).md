@@ -253,14 +253,6 @@ The pipeline triggers automatically, authenticates to Vault, validates all modul
 
 **Lead with:** "I built a private Terraform module library published to Terraform Cloud, with HashiCorp Vault issuing dynamic Azure credentials to the pipeline via OIDC. No Azure credentials are stored in GitHub secrets — Vault creates a service principal at the start of each run and revokes it when it expires."
 
-**Be ready to explain:**
-- What a Terraform module registry does and why teams use it instead of copying Terraform code
-- How Vault JWT authentication works with GitHub OIDC and why it's more secure than static secrets
-- Why dynamic credentials are more secure than static service principals in GitHub secrets
-- The difference between `terraform validate` and `terraform plan`, and why validate runs on PRs
-- How the `bound_claims` glob pattern scopes Vault access to a specific repository
-- Why `application_object_id` eliminates Azure AD replication delays in dynamic credential generation
-
 ---
 
 ## Repository
